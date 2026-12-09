@@ -1,28 +1,25 @@
-# Estimación del peso vivo de alpacas Suri con regresión múltiple
+# Live Weight Estimation of Suri Alpacas — Multiple Regression
 
-Modelo para estimar el **peso vivo** de alpacas de raza Suri a partir de 15 medidas biométricas
-(datos del CIP La Raya, UNA-Puno, 2019), buscando el modelo más parsimonioso.
+Model to estimate the **live weight** of Suri alpacas from 15 body measurements
+(data from CIP La Raya, Universidad Nacional del Altiplano, 2019), searching for the most parsimonious model.
 
-## Método
-- Análisis exploratorio y matriz de correlaciones.
-- Selección de variables: *stepwise* (AIC), todos los subconjuntos y mejores subconjuntos (`olsrr`, `leaps`).
-- Diagnóstico completo de supuestos: normalidad (Shapiro, Lilliefors, Anderson-Darling, Jarque-Bera),
-  homocedasticidad (Breusch-Pagan), independencia (Durbin-Watson, rachas), multicolinealidad (VIF) y gráficos de regresión parcial.
+## Methods
+- Exploratory analysis and correlation matrix.
+- Variable selection: stepwise (AIC), all-subsets and best-subsets (`olsrr`, `leaps`).
+- Full assumption diagnostics: normality (Shapiro-Wilk, Lilliefors, Anderson-Darling, Jarque-Bera),
+  homoscedasticity (Breusch-Pagan), independence (Durbin-Watson, runs test), multicollinearity (VIF), partial regression plots.
 
-## Contenido
-| Archivo | Descripción |
+## Contents
+| File | Description |
 |---|---|
-| `regresion_multiple_2026.R` | Análisis completo en R |
-| `REGRESION_LINEAL_MULTIPLE_alpacas.ipynb` | Mismo análisis en Python (notebook) |
-| `python/analisis_alpacas_suri.py` | Script Python con stepwise y figuras (`python/fig*.png`) |
-| `alpaca_suri.csv` / `.xlsx` | Datos |
-| `trabajo.pdf` | Informe |
+| `regresion_multiple_2026.R` | Full analysis in R |
+| `REGRESION_LINEAL_MULTIPLE_alpacas.ipynb` | Same analysis in Python |
+| `python/analisis_alpacas_suri.py` | Python script with stepwise selection and figures |
+| `alpaca_suri.csv` / `.xlsx` | Data |
+| `trabajo.pdf` | Report |
 
-## Ejecutar
-```bash
-pip install -r requirements.txt
-cd python && python analisis_alpacas_suri.py
-```
-En R: abrir `regresion_multiple_2026.R` en RStudio (paquetes: tidyverse, car, lmtest, olsrr, leaps, MASS, psych, corrplot, nortest, moments, lawstat, performance).
+## Stack
+R · Python · statsmodels · scikit-learn
 
-**Stack:** R · Python · statsmodels · scikit-learn
+---
+*Code comments, notebooks and reports are in Spanish. Spanish documentation: [README.es.md](README.es.md).*
