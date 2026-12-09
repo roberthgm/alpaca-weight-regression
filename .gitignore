@@ -1,0 +1,11 @@
+# Generado para el portafolio
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
